@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owed Privacy Policy</title>
+<style>
+  :root { --paper:#F5F1E8; --surface:#FFFDF8; --ink:#14231D; --muted:#6B6A62; --forest:#1F4D3A; --brass:#A97C32; --hair:rgba(20,35,29,.1); }
+  @media (prefers-color-scheme: dark) { :root { --paper:#0E1412; --surface:#18201C; --ink:#ECE6DA; --muted:#9A978D; --forest:#8CC2A5; --brass:#D4A75A; --hair:rgba(236,230,218,.1); } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  .mark { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 600; font-size: 30px; }
+  .mark span { color: var(--brass); }
+  h1, h2 { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 600; line-height: 1.2; }
+  h1 { font-size: 40px; margin: 28px 0 8px; }
+  h2 { font-size: 23px; margin: 40px 0 8px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 600; color: var(--muted); }
+  .summary { background: var(--surface); border: 1px solid var(--hair); border-radius: 20px; padding: 20px 24px; margin: 28px 0; }
+  .summary li { margin: 6px 0; }
+  a { color: var(--forest); }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--hair); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">owed<span>.</span></div>
+  <h1>Privacy Policy</h1>
+  <div class="eyebrow">Effective December 15, 2026</div>
+
+  <div class="summary">
+    <strong>The short version</strong>
+    <ul>
+      <li>Owed has no accounts and no servers that receive your personal data.</li>
+      <li>Your answers, saved claims and payout notes stay on your iPhone.</li>
+      <li>If you connect your email, Owed reads only matching message headers and previews, on your iPhone. Your emails are never sent to us.</li>
+      <li>We don't sell data, show ads or use tracking or analytics SDKs.</li>
+    </ul>
+  </div>
+
+  <p>This policy explains how the Owed iOS app ("Owed", "we", "us"), made by Varv Studio, handles information. Owed helps people in the United States find open class action settlements, check whether they may qualify, and remember claim deadlines.</p>
+
+  <h2>1. Information that stays on your device</h2>
+  <table>
+    <tr><th>What</th><th>Why</th><th>Where it's kept</th></tr>
+    <tr><td>Your answers in the app: what has happened to you, and the companies you use</td><td>To match settlements to you</td><td>On your iPhone (app storage)</td></tr>
+    <tr><td>Settlements you save, file or mark as paid, including any payout amount you enter</td><td>Your claim tracker and reminders</td><td>On your iPhone (app storage)</td></tr>
+    <tr><td>Email sign-in tokens, if you connect an inbox</td><td>To search your inbox when you ask</td><td>Your iPhone's Keychain, on this device only</td></tr>
+    <tr><td>Email evidence: sender, subject, date and a short label for each matching email</td><td>To show why a settlement matches you</td><td>On your iPhone (app storage)</td></tr>
+  </table>
+  <p>We never receive any of this information. If you delete the app, it is deleted with it.</p>
+
+  <h2>2. Connecting Gmail or Outlook (optional)</h2>
+  <p>You can connect a Gmail or Outlook account so Owed can look for receipts, account emails and data breach notices from companies involved in open settlements.</p>
+  <ul>
+    <li><strong>Access:</strong> read-only. Owed asks Google for <code>gmail.readonly</code>, and Microsoft for <code>Mail.Read</code> and <code>User.Read</code>. Owed cannot send, delete or change email.</li>
+    <li><strong>What is retrieved:</strong> Owed runs targeted searches for company names and phrases such as "data breach". For matching messages it retrieves only the sender, subject, date and the short preview the provider returns. It does not download full message bodies or attachments.</li>
+    <li><strong>Where it is processed:</strong> the requests go directly from your iPhone to Google or Microsoft. Matching happens on your iPhone, using simple name matching and, on supported devices, Apple's on-device language model. No email content is sent to Varv Studio or to any other third party.</li>
+    <li><strong>What we don't do:</strong> we don't use email data for advertising, sell or transfer it, let any person read it, or use it to train AI models.</li>
+    <li><strong>When it runs:</strong> only when you start a scan, or after a scan you started during setup.</li>
+  </ul>
+  <p>Owed's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p><strong>Disconnecting:</strong> in Owed, go to Settings, then Email scan, then Disconnect. This deletes the sign-in token and the email evidence from that account on your device. You can also revoke access at any time in your <a href="https://myaccount.google.com/permissions">Google account</a> or <a href="https://account.live.com/consent/Manage">Microsoft account</a>.</p>
+
+  <h2>3. Information that leaves your device</h2>
+  <ul>
+    <li><strong>Settlement list:</strong> the app downloads a public list of settlements from our hosting provider. Like any web request, this reveals your IP address to that host, which may keep standard server logs. The request contains no personal information, and we don't link it to you.</li>
+    <li><strong>Official settlement sites:</strong> when you open a settlement's official site, that site's own privacy policy applies. Owed never files a claim for you and never enters your details on those sites.</li>
+    <li><strong>Purchases:</strong> Owed Plus subscriptions are processed by Apple. We don't receive your payment details. Apple tells the app whether a subscription is active.</li>
+    <li><strong>Notifications:</strong> deadline reminders are scheduled locally on your iPhone. We don't run a push notification server.</li>
+  </ul>
+
+  <h2>4. Data source credit</h2>
+  <p>Settlement information comes from <a href="https://settlementinsight.com">Settlement Insight</a>, which compiles public court and settlement records. Owed is not a law firm and does not give legal advice. Always check eligibility and file on the official settlement website. Legitimate settlements never charge you to file a claim.</p>
+
+  <h2>5. Children</h2>
+  <p>Owed is not directed to children under 13, and we do not knowingly collect information from them.</p>
+
+  <h2>6. Your choices and rights</h2>
+  <p>Because your information stays on your device, you control it directly:</p>
+  <ul>
+    <li>Edit your answers in Settings.</li>
+    <li>Remove tracked claims.</li>
+    <li>Disconnect email.</li>
+    <li>Turn off notifications in iOS Settings.</li>
+    <li>Delete the app to remove everything.</li>
+  </ul>
+  <p>Depending on where you live, including California, you may have rights to know about, delete or correct personal information. We don't hold personal information about you, but you can contact us with any request.</p>
+
+  <h2>7. Changes</h2>
+  <p>If we change how Owed handles information, for example by adding a feature that needs a server, we will update this policy and change the effective date before the change ships. Significant changes will be announced in the app.</p>
+
+  <h2>8. Contact</h2>
+  <p>Varv Studio, <a href="mailto:varvteam@varvstudios.com">varvteam@varvstudios.com</a></p>
+
+  <p class="muted">Owed for iOS. This policy applies to the app and to this page.</p>
+</main>
+</body>
+</html>
